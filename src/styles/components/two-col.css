@@ -1,0 +1,31 @@
+.two-col {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 2rem;
+  align-items: center;
+  background: var(--bg-white);
+  border-radius: var(--radius);
+  padding: 3.5rem 2rem;
+  border: 1px solid var(--border-card);
+  box-shadow: var(--shadow-sm);
+}
+.two-col-img {
+  border-radius: var(--radius);
+}
+.two-col-img img {
+  width: 100%;
+  display: block;
+}
+.two-col-text {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  text-align: left;
+  max-width: 26.25rem;
+}
+.two-col-text p {
+  font-size: 0.9rem;
+  color: var(--text-olive);
+  line-height: 2;
+  text-align: left;
+}

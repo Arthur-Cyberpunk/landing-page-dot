@@ -1,0 +1,133 @@
+<section class="section section-light" id="atividades">
+  <div class="container">
+    <h2 class="section-title">
+      Lorem ipsum dolor, sit amet consectetur<br />adipisicing elit
+    </h2>
+    <p class="section-desc">
+      It is a long established fact that a reader will be distracted by the
+      readable content of a page when looking at its layout.
+    </p>
+
+    <div class="player" id="audio-player">
+      <audio id="audio-element">
+        <source src="./assets/audios/Soluções inovadoras- DOT Digital Group (youtube).mp3" type="audio/mpeg">
+      </audio>
+      <button class="player-play" id="play-btn" aria-label="Play">
+        <img src="./assets/icons/button-player.png" alt="Play" id="play-icon" />
+      </button>
+      <div class="player-bar" id="progress-container">
+        <div class="player-progress" id="progress-bar"></div>
+      </div>
+      <span class="player-time" id="time-display">00:00</span>
+      <button class="player-volume" id="volume-btn" aria-label="Volume">
+        <img src="./assets/icons/sound.png" alt="Volume" id="volume-icon" />
+      </button>
+      <div class="player-volume-bar" id="volume-container">
+        <div class="player-volume-progress" id="volume-bar"></div>
+      </div>
+      <button class="player-settings" aria-label="Configurações">
+        <img src="./assets/icons/settings.png" alt="Configurações" />
+      </button>
+    </div>
+
+    <div class="activity-card" id="atividade-discursiva">
+      <div class="activity-header">
+        <div class="activity-icon pencil-icon">
+          <img src="./assets/icons/pencil.png" alt="Lápis" />
+        </div>
+        <div class="activity-text">
+          <h3 class="activity-title">Atividade discursiva</h3>
+          <p class="activity-desc">
+            It is a long established fact that a reader will be distracted
+            by the readable content of a page when looking at its layout.
+          </p>
+        </div>
+      </div>
+      <textarea
+        class="activity-textarea"
+        id="discursiva-textarea"
+        placeholder="Digite sua resposta aqui..."
+      ></textarea>
+      <div class="activity-actions">
+        <button class="btn btn-outline" id="discursiva-responder">Responder</button>
+        <button class="btn btn-primary-sm" id="discursiva-alterar" disabled>Alterar</button>
+      </div>
+      <div class="feedback-box success" id="discursiva-feedback" style="display: none;">
+        <button class="feedback-close" aria-label="Fechar feedback">&times;</button>
+        <strong>É isso aí</strong>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur
+          commodi odio maiores accusamus aspernatur consequatur ipsam
+          dignissimos magnam hic, velit est perferendis explicabo aperiam
+          ratione veritatis labore.
+        </p>
+      </div>
+    </div>
+
+    <div class="activity-card" id="atividade-objetiva">
+      <div class="activity-header">
+        <div class="activity-icon check-icon">
+          <img
+            src="./assets/icons/activity-objective.png"
+            alt="Atividade Objetiva"
+          />
+        </div>
+        <div class="activity-text">
+          <h3 class="activity-title">Atividade Objetiva</h3>
+          <p class="activity-desc">
+            It is a long established fact that a reader will be distracted
+            by the readable content of a page.
+          </p>
+        </div>
+      </div>
+      <div class="options-list" id="objetiva-options">
+        <label class="option">
+          <input type="radio" name="quiz" value="a" />
+          <span class="option-radio"></span>
+          <span
+            >A) Lorem ipsum is simply dummy text of the printing and
+            typesetting industry.</span
+          >
+        </label>
+        <label class="option">
+          <input type="radio" name="quiz" value="b" />
+          <span class="option-radio"></span>
+          <span
+            >B) Lorem ipsum is simply dummy text of the printing and
+            typesetting industry.</span
+          >
+        </label>
+        <label class="option">
+          <input type="radio" name="quiz" value="c" />
+          <span class="option-radio"></span>
+          <span
+            >C) Lorem ipsum is simply dummy text of the printing and
+            typesetting industry.</span
+          >
+        </label>
+        <label class="option">
+          <input type="radio" name="quiz" value="d" />
+          <span class="option-radio"></span>
+          <span
+            >D) Lorem ipsum is simply dummy text of the printing and
+            typesetting industry.</span
+          >
+        </label>
+      </div>
+      <div class="activity-actions">
+        <button class="btn btn-outline" id="objetiva-responder">Responder</button>
+        <button class="btn btn-primary-sm" id="objetiva-alterar" disabled>Alterar</button>
+      </div>
+      <div class="feedback-box error" id="objetiva-feedback" style="display: none;">
+        <button class="feedback-close" aria-label="Fechar feedback">&times;</button>
+        <strong>Tente novamente!</strong>
+        <p>
+          Lorem ipsum dolor sit, amet consectetur adipisicing elit. Pariatur
+          commodi odio maiores accusamus aspernatur consequatur ipsam
+          dignissimos magnam hic, velit est perferendis explicabo aperiam
+          ratione veritatis labore.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

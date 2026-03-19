@@ -1,0 +1,182 @@
+.quote-text-card {
+  background: var(--text-dark);
+  border-radius: var(--radius);
+  padding: 2.5rem;
+  margin-bottom: 1.5rem;
+}
+.quote-text {
+  font-size: 1.125rem;
+  font-weight: 500;
+  font-style: normal;
+  line-height: 1.828rem;
+  letter-spacing: 0;
+  color: var(--text-white);
+  margin: 0;
+}
+.quote-bottom-section {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 3rem;
+  background: var(--bg-light);
+  border-radius: var(--radius);
+  padding: 3rem 2rem;
+}
+.quote-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  position: relative;
+  min-width: 17.5rem;
+  height: 20rem;
+  min-height: 20rem;
+  max-height: 20rem;
+  background: var(--text-dark);
+  border-radius: var(--radius);
+  padding: 2rem 1.5rem;
+  overflow: hidden;
+}
+.quote-side.open {
+  background: var(--bg-card-open);
+}
+.question-mark {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--text-white);
+  line-height: 1;
+  margin: 0;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+}
+.quote-side.open .question-mark {
+  max-height: 6.25rem;
+  opacity: 1;
+  position: static;
+  color: var(--text-dark);
+}
+.quote-side-content {
+  max-height: 31.25rem;
+  overflow: hidden;
+  opacity: 1;
+  background: transparent;
+  border-radius: var(--radius);
+  padding: 0;
+  width: 100%;
+  order: -1;
+  flex: 0 1 auto;
+  text-align: center;
+}
+.quote-side.open .quote-side-content {
+  max-height: 0;
+  opacity: 0;
+  padding: 0;
+}
+.quote-side-content p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-white);
+  line-height: 1.7;
+  margin: 0;
+}
+.quote-side-btn {
+  background: transparent;
+  border: 1.5px solid var(--text-white);
+  color: var(--text-white);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 2rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.quote-side.open .quote-side-btn {
+  border-color: var(--text-dark);
+  color: var(--text-dark);
+}
+.quote-side-btn:hover {
+  background: var(--text-white);
+  color: var(--text-dark);
+}
+.quote-side.open .quote-side-btn:hover {
+  background: var(--text-dark);
+  color: var(--text-white);
+}
+.quote-card-center {
+  background: var(--text-dark);
+  border: none;
+  border-radius: var(--radius);
+  padding: 2.5rem 2rem;
+  max-width: 22.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1.5rem;
+  height: 21.875rem;
+  min-height: 21.875rem;
+  max-height: 21.875rem;
+  overflow: hidden;
+}
+.quote-card-center.open {
+  background: var(--bg-card-open);
+}
+.question-mark-center {
+  font-size: 3.5rem;
+  font-weight: 800;
+  color: var(--text-white);
+  line-height: 1;
+  margin: 0;
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  position: absolute;
+}
+.quote-card-center.open .question-mark-center {
+  max-height: 6.25rem;
+  opacity: 1;
+  position: static;
+  color: var(--text-dark);
+}
+.quote-card-content {
+  max-height: 31.25rem;
+  overflow: hidden;
+  opacity: 1;
+  flex: 0 1 auto;
+}
+.quote-card-center.open .quote-card-content {
+  max-height: 0;
+  opacity: 0;
+}
+.quote-card-center p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-white);
+  line-height: 1.7;
+  margin: 0;
+}
+.btn-outline-dark {
+  background: transparent;
+  border: 1.5px solid var(--text-white);
+  color: var(--text-white);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 1.8rem;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+}
+.quote-card-center.open .btn-outline-dark {
+  border-color: var(--text-dark);
+  color: var(--text-dark);
+}
+.btn-outline-dark:hover {
+  background: var(--text-white);
+  color: var(--text-dark);
+}
+.quote-card-center.open .btn-outline-dark:hover {
+  background: var(--text-dark);
+  color: var(--text-white);
+}

@@ -1,0 +1,15 @@
+body {
+  font-family:
+    "Inter",
+    system-ui,
+    -apple-system,
+    sans-serif;
+  color: var(--text-dark);
+  background: var(--bg-light);
+  line-height: 1.6;
+  font-size: 0.9375rem;
+}
+.container {
+  width: min(100% - 2rem, var(--container));
+  margin-inline: auto;
+}

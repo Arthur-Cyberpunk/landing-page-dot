@@ -1,0 +1,23 @@
+@media (max-width: 1024px) {
+  .accordion {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .accordion-trigger {
+    font-size: 0.9rem;
+    padding: 0.9rem 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .accordion-trigger {
+    font-size: 0.85rem;
+    padding: 0.8rem;
+  }
+
+  .accordion-content p {
+    font-size: 0.85rem;
+  }
+}

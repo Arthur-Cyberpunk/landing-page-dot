@@ -1,0 +1,18 @@
+.site-footer {
+  background: var(--bg-dark);
+  padding: 1.5rem 0;
+}
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer-brand {
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+}
+.footer-copy {
+  font-size: 0.78rem;
+  color: var(--text-footer);
+}

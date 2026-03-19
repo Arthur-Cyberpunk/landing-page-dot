@@ -1,0 +1,76 @@
+.hero {
+  min-height: 100vh;
+  background: var(--bg-dark);
+  background-image:
+    url("../../../assets/images/border1.png"),
+    url("../../../assets/images/border2.png"),
+    url("../../../assets/images/lines.png");
+  background-size: auto, auto, cover;
+  background-position:
+    bottom center,
+    right 15% top 25%,
+    center;
+  background-repeat: no-repeat, no-repeat, no-repeat;
+  padding: 8rem 0 7rem;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+.hero .container {
+  width: 100%;
+  max-width: 100rem;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 6rem;
+  align-items: center;
+}
+.hero-content h1 {
+  font-size: 4.5rem;
+  font-weight: 700;
+  font-style: normal;
+  line-height: 4.5rem;
+  letter-spacing: -0.1125rem;
+  color: var(--text-white);
+  margin-bottom: 4rem;
+  max-width: 32.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 2rem;
+}
+.hero-gradient {
+  width: auto;
+  height: auto;
+  max-height: 12.5rem;
+  margin-top: -0.625rem;
+}
+.highlight {
+  color: var(--primary);
+}
+.hero-sub {
+  font-size: 1.125rem;
+  font-weight: 400;
+  font-style: normal;
+  line-height: 1.828rem;
+  letter-spacing: 0;
+  color: var(--text-muted);
+  max-width: 50ch;
+  margin-bottom: 4rem;
+  padding-left: 1.5rem;
+}
+.hero-card {
+  display: flex;
+  justify-content: center;
+  margin-top: 9rem;
+}
+.hero-card img {
+  width: 100%;
+  max-width: 43.75rem;
+  height: auto;
+  display: block;
+  border-radius: var(--radius-sm);
+}

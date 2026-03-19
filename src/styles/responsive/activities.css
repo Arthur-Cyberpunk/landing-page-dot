@@ -1,0 +1,47 @@
+@media (max-width: 768px) {
+  .activity-card {
+    padding: 1.5rem;
+  }
+
+  .activity-actions {
+    flex-direction: column;
+  }
+
+  .activity-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .activity-header {
+    gap: 0.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .activity-card {
+    padding: 1.2rem;
+  }
+
+  .activity-icon {
+    width: 2.25rem;
+    height: 2.25rem;
+  }
+
+  .activity-title {
+    font-size: 1rem;
+  }
+
+  .activity-textarea {
+    min-height: 5rem;
+  }
+
+  .option {
+    font-size: 0.82rem;
+    padding: 0.7rem 0.8rem;
+  }
+
+  .option-radio {
+    width: 1rem;
+    height: 1rem;
+  }
+}

@@ -1,0 +1,28 @@
+.section {
+  padding: 2.5rem 0;
+}
+.section-light {
+  background: var(--bg-light);
+}
+.section-title {
+  font-size: 3rem;
+  font-weight: 900;
+  color: var(--text-heading);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.6rem;
+}
+.section-title.center,
+.section-desc.center {
+  text-align: center;
+}
+.section-desc {
+  color: var(--text-olive);
+  font-size: 1.125rem;
+  font-weight: 400;
+  max-width: 100%;
+  margin-bottom: 3rem;
+}
+.section-desc.center {
+  margin-inline: auto;
+}

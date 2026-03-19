@@ -1,0 +1,26 @@
+@media (max-width: 1024px) {
+  .two-col {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .two-col-text {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .two-col {
+    padding: 2rem 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .two-col {
+    padding: 1.5rem 1rem;
+  }
+
+  .two-col-text p {
+    font-size: 0.85rem;
+  }
+}

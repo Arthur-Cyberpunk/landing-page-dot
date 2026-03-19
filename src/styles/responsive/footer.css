@@ -1,0 +1,17 @@
+@media (max-width: 768px) {
+  .footer-inner {
+    flex-direction: column;
+    gap: 0.8rem;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer-brand {
+    font-size: 1.3rem;
+  }
+
+  .footer-copy {
+    font-size: 0.7rem;
+  }
+}
